@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Leo AI</string>
+    <string name="nav_chat">Leo</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_vault">Memory</string>
+    <string name="nav_privacy">Settings</string>
+
+    <string name="cd_leo_avatar">Leo AI logo</string>
+    <string name="cd_new_chat">Start new conversation</string>
+    <string name="cd_chat_history">Open conversation history</string>
+    <string name="cd_attach_image">Attach photo</string>
+    <string name="cd_remove_image">Remove attached photo</string>
+    <string name="cd_voice_input">Speak to Leo</string>
+    <string name="cd_live_call">Start Leo Live call</string>
+    <string name="cd_video_studio">Open Video Studio</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_stop_generating">Stop generating response</string>
+    <string name="cd_copy_text">Copy text</string>
+    <string name="cd_speak_text">Read message aloud</string>
+    <string name="cd_stop_speaking">Stop reading aloud</string>
+    <string name="cd_delete_message">Delete message</string>
+    <string name="cd_save_to_vault">Save to Memory</string>
+    <string name="cd_add_memory">Add memory note</string>
+    <string name="cd_pin_chat">Pin conversation</string>
+    <string name="cd_unpin_chat">Unpin conversation</string>
+    <string name="cd_rename_chat">Rename conversation</string>
+    <string name="cd_delete_chat">Delete conversation</string>
+    <string name="cd_close">Close</string>
+
+    <string name="chat_placeholder">Ask Leo anything…</string>
+    <string name="chat_memory_on">Memory On</string>
+    <string name="chat_memory_off">Memory Off</string>
+    <string name="chat_empty_subtitle">Chat, talk live, or direct your next video with Leo.</string>
+    <string name="chat_history_title">Conversations</string>
+    <string name="chat_history_search">Search conversations…</string>
+    <string name="chat_history_empty">No conversations yet.</string>
+    <string name="chat_retry">Retry</string>
+    <string name="chat_thinking">Thinking…</string>
+    <string name="chat_copied">Copied to clipboard</string>
+
+    <string name="vault_title">Memory</string>
+    <string name="vault_subtitle">Preferences, goals, and routines that help Leo tailor every response.</string>
+    <string name="vault_empty_title">No saved memories yet</string>
+    <string name="vault_empty_subtitle">Add facts, preferences, or goals so Leo understands your style and context.</string>
+    <string name="vault_add_title">Add Memory</string>
+    <string name="vault_edit_title">Edit Memory</string>
+
+    <string name="privacy_title">Settings</string>
+    <string name="privacy_subtitle">Personalize Leo’s voice, tone, appearance, and stored data.</string>
+    <string name="privacy_architecture_title">Privacy &amp; Data Control</string>
+    <string name="privacy_architecture_body">Manage your conversations, memories, and video projects anytime. You can export everything as JSON or permanently clear all stored data with one tap. Prompts are sent over encrypted HTTPS to generate Leo’s replies.</string>
+</resources>

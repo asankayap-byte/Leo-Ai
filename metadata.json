@@ -1,0 +1,6 @@
+{
+  "name": "Leo AI",
+  "description": "Private personal AI assistant with local on-device chat history, personal memory vault, and customizable persona.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
